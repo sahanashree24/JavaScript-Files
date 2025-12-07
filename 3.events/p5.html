@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Key Board Events</h1>
+    <!-- onkeyup, onkeydown, onkeypress(deprecated) -->
+
+    <form action="">
+        <div>
+            <label for="name">Your name</label>
+            <input type="text" id="myname" value="" onkeyup="readName()">
+        </div>
+    </form>
+    <hr>
+    <div id="out"></div>
+
+    <script>
+        var mynameEl = document.getElementById('myname')
+        var outEl = document.getElementById("out")
+
+        function readName() {
+            outEl.innerHTML = `<h1>${mynameEl.value}</h1>`
+        }
+    </script>
+</body>
+</html>

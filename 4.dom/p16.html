@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>DOM sliblings</h1>
+
+    <div>
+        <p>sample para-1</p>
+        <p>sample para-2</p>
+        <p>sample para-3</p>
+        <p>sample para-4</p>
+        <p class="fifth">sample para-5</p>
+    </div>
+
+    <script>
+        let first = document.querySelector("p")
+        console.log(first) // 1st node
+        //parent element
+        console.log(first.parentElement)
+        console.log(first.parentElement.parentElement)
+        console.log(first.parentElement.parentElement.parentElement)
+        console.log(first.parentElement.parentElement.parentElement.parentElement)
+        console.log(`\n`)
+
+        // child element
+        let blk = document.querySelector("div")
+        console.log(blk.children)
+        console.log(blk.children[0])
+        console.log(blk.children[4])
+        console.log(blk.children[2])
+        console.log(blk.children[5])
+
+        console.log('\n')
+
+        // next element sibling
+        console.log(first.nextElementSibling)
+        console.log(first.nextElementSibling.nextElementSibling)
+        console.log(first.nextElementSibling.nextElementSibling.nextElementSibling)
+        console.log(first.nextElementSibling.nextElementSibling.nextElementSibling.nextElementSibling)
+        console.log(first.nextElementSibling.nextElementSibling.nextElementSibling.nextElementSibling.nextElementSibling)
+        console.log('\n')
+
+        // previous element sibling
+        let fifth = document.querySelector(".fifth")
+        console.log(fifth)
+        console.log(fifth.previousElementSibling)
+        console.log(fifth.previousElementSibling.previousElementSibling)
+        console.log(fifth.previousElementSibling.previousElementSibling.previousElementSibling)
+        console.log(fifth.previousElementSibling.previousElementSibling.previousElementSibling.previousElementSibling)
+    </script>
+
+</body>
+
+</html>

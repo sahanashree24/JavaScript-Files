@@ -1,0 +1,69 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+.container .row {
+    width: 100%;
+}
+
+.row .title {
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.row .box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.box #loginForm {
+    border: 2px solid slategray;
+    padding: 30px;
+}
+
+#loginForm .form-item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 100%;
+    flex-direction: column;
+    margin: 1rem;
+}
+
+.form-item .form-input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 2px solid slategray;
+    outline: none;
+    border-radius: 6px;
+}
+
+.btn {
+    padding: 8px 10px;
+    border: none;
+    width: 100px;
+    cursor: pointer;
+    color:#fff;
+}
+
+.success {
+    background-color: green;
+}

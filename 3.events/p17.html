@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>onplay, onpause,onvolumechange,onseeking, onseeked</h1>
+
+     <video src="http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" width="500" height="400" controls  onplay="playHandler()" onpause="pauseHandler()" onvolumechange="volHandler()" onseeking="seekHandler()"></video>
+
+     <h1 id="out"></h1>
+
+     <script>
+        var out = document.getElementById("out")
+
+        function playHandler() {
+            out.innerText = `video started playing`;
+            out.style.color = "green";
+        }
+
+        function pauseHandler() {
+            out.innerText = `video paused`;
+            out.style.color = "orangered";
+        }
+
+        function volHandler() {
+            out.innerText = `volume is changing`;
+            out.style.color = "orange";
+        }
+
+        function seekHandler() {
+            out.innerText = `video time is changing`;
+            out.style.color = "deeppink";
+        }
+     </script>
+</body>
+</html>

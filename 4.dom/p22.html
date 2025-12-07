@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>document.cookie</h1>
+    <!-- cookie is a browser variable  -->
+
+    <form method="post" onsubmit="handler(event)">
+        <label for="user">Enter username</label>
+        <input type="text" name="user" id="user" required>
+
+        <br><br>
+        <input type="submit" value="Add Value">
+    </form>
+
+    <hr>
+
+    <h1 id="out"></h1>
+
+    <script>
+        // storing cookie data
+        function handler(event) {
+            event.preventDefault();
+            let userEl = document.getElementById("user")
+            console.log('user =', userEl.value)
+
+            // set cookie
+            document.cookie = `username=${userEl.value};expires=22 Feb 2025 10:30:00 am GMT+5.30;SameSite=none;Secure`;
+            console.log('cookie set successfully');
+            window.location.reload(); // reloading the page
+        }
+
+        // read the cookie
+        (function () {
+            if (!document.cookie) {
+                document.getElementById("out").innerText = `No cookie value`;
+            } else {
+                let data = document.cookie.split("=");
+                console.log(data)
+                document.getElementById("out").innerText = `${data[0]} is ${data[1]}`;
+            }
+        })()
+    </script>
+</body>
+
+</html>

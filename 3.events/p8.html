@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>onchange</h1>
+
+    <form action="">
+        <label for="">Select Course</label>
+        <select name="course" id="course" onchange="handler()">
+            <option value="null">Choose Course</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="js">JavaScript</option>
+            <option value="react">ReactJS</option>
+        </select>
+    </form>
+
+    <hr>
+
+    <h1 id="out"></h1>
+    <script>
+        var courseEl = document.getElementById("course")
+        var outEl = document.getElementById("out")
+
+        function handler() {
+            if(courseEl.value === "null") {
+                outEl.innerText = "choose proper course";
+            } else {
+                outEl.innerText = courseEl.value;
+            }
+        }
+    </script>
+</body>
+</html>

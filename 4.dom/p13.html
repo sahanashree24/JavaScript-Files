@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>document.activeElement</h1>
+
+    <form>
+        <textarea name="" id="" onmouseup="handler(event)" rows="6" cols="30">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore incidunt quae distinctio ea deleniti officiis, suscipit, repellat atque fugiat vero ex rem sequi omnis unde quam sed perspiciatis. Impedit, officia?
+        </textarea>
+    </form>
+
+    <script>
+        function handler(event) {
+            let selEl = document.activeElement;
+            console.log('selected element =', selEl)
+
+            // read the whole text
+            let msg = selEl.value;
+            console.log('completed msg =', msg)
+
+            // seperate the selected text from whole text (string.substring(start,end))
+            let selText = msg.substring(selEl.selectionStart, selEl.selectionEnd)
+            console.log('selected text =', selText)
+        }
+    </script>
+</body>
+
+</html>

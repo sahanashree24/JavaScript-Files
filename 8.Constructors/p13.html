@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Parameterised constructor</h1>
+
+    <script>
+        function Course(ti,du) {
+            this.title = ti;
+            this.duration = du;
+        }
+
+        let x1 = new Course("html", "15days")
+        console.log('x1 = ', x1)
+
+        document.write(`<h3> course title = ${x1.title} and duration = ${x1.duration} </h3>`)
+
+        let x2 = new Course("css", "30 days")
+        console.log('x2 = ', x2)
+
+        document.write(`<h3> course title = ${x2.title} and duration = ${x2.duration} </h3>`)
+    </script>
+</body>
+</html>

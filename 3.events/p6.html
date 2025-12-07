@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box {
+            width: 200px;
+            height: 200px;
+            margin: auto;
+            text-align: justify;
+            word-break: break-all;
+            border: 2px solid slategray;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>mouse events</h1>
+    <!-- onmouseover
+         onmouseout
+         onmouseup
+         onmousedown
+         onmouseenter
+         onmouseleave
+         onscroll
+         onmousewheel(deprecated) 
+    -->
+
+    <div id="box" onmouseup="handler1()" onmousedown="handler2()">
+        <h3>box heading</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus dignissimos asperiores beatae inventore facilis est tempore optio corrupti sed, nemo voluptatum suscipit exercitationem, magni cupiditate! Nam iste rem pariatur quas!</p>
+    </div>
+
+    <script>
+        var boxEl = document.getElementById("box")
+
+        function handler1() {
+            boxEl.style.backgroundColor = "orange";
+        }
+        function handler2() {
+            boxEl.style.backgroundColor = "deeppink";
+        }
+    </script>
+</body>
+</html>

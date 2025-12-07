@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Form events</h1>
+    <h3>onfocus and onblur</h3>
+    <h3>onfocusin and onfocusout</h3>
+
+    <div>
+       <div>
+            <label for="username">Your name</label>
+            <input type="text" name="username" id="username" onfocusin="focusHandler(event)" onfocusout="blurHandler(event)">
+       </div>
+       <div>
+            <label for="password">Your password</label>
+            <input type="password" name="password" id="password" onfocus="focusHandler(event)" onblur="blurHandler(event)">
+       </div>
+    </div>
+
+    <script>
+        // trigger when mouse pointer inside the form input
+        function focusHandler(event) {
+            event.target.style.backgroundColor = "green";
+            event.target.style.borderColor = "green";
+            event.target.style.outlineColor = "green";
+        }
+
+        // trigger when pointer is out of form input
+        function blurHandler(event) {
+            event.target.style.backgroundColor = "slategray";
+            event.target.style.borderColor = "slategray";
+            event.target.style.outlineColor = "slategray";
+        }
+    </script>
+</body>
+</html>

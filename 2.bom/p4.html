@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>open and close</h1>
+    <!-- tab and window -->
+
+    <button onclick="openTab()">Open Tab</button>
+    <button onclick="openWindow()">open window</button>
+
+    <hr>
+    <button onclick="clsTab()">Close Tab</button>
+    <button onclick="clsWindow()">Close Window</button>
+
+    <script>
+        var cls1 ;
+        function openTab() {
+            //open("p1.html")
+          cls1 = open("https://dummyjson.com")
+        }
+
+        function clsTab() {
+            cls1.close()
+        }
+
+        var cls2;
+        function openWindow() {
+           cls2  =  open("https://dummyjson.com", "new tab", "width=200px;height=200px;")
+        }
+
+        function clsWindow() {
+            cls2.close()
+        }
+    </script>
+</body>
+</html>

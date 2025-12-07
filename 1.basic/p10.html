@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Conditional statement</h1>
+
+    <!-- 
+        if block  - one condition
+        if and else - two condition
+        if,else if and else - more than two
+        switch case default
+    -->
+
+    <script>
+        var x = 39
+        if(x > 20) {
+            document.write(`<h1>  x = ${x} is greater than 20 </h1>`)
+        }
+
+        var a = 24
+        if(a > 40) {
+            document.write(`<h1> a = ${a} value is greater than 40 </h1>`)
+        } else {
+            document.write(`<h1> a = ${ a } value is less than 40 </h1>`)
+        }
+
+        //var p = 100
+        var p = undefined
+
+        if(p > 100) {
+            document.write(`<h1> p = ${p} is greater than 100 </h1>`)
+        } else if (p < 100) {
+            document.write(`<h1> p = ${p} is less than 100 </h1>`)
+        } else if (p === 100) {
+            document.write(`<h1> p = ${p} is equal to 100 </h1>`)
+        } else {
+            document.write(`<h1> check yor input </h1>`)
+        }
+
+        var day = 6
+        switch(day) {
+            case 1: document.write(`<h1>Monday</h1>`)
+                break;
+            case 2: document.write(`<h1>Tuesday</h1>`)
+                break;
+            case 3: document.write(`<h1>Wednesday</h1>`) 
+                break;
+            case 4: document.write(`<h1>Thursday</h1>`)
+                break;
+            case 5: document.write(`<h1>Friday</h1>`)
+                break;
+            case 6: document.write(`<h1>Saturday</h1>`)
+                break;
+            case 7: document.write(`<h1>Sunday</h1>`)
+                break;
+            default: document.write(`<h1>Check your input</h1>`)
+        }
+    </script>
+</body>
+</html>

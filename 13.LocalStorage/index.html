@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>local storage</h1>
+<!-- 
+    localStorage.setItem(key,value) - to add item to localStorage
+    localStorage.getItem(key) - to read stored item
+    localStorage.removeItem(key) - to remove only key
+    localStorage.clear() - to clear complete local storage    
+-->
+
+<form id="myForm" method="post" autocomplete="off">
+    <div>
+        <label for="name">Enter your name</label>
+        <input type="text" name="name" id="name" required>
+    </div>
+
+    <div>
+        <input type="submit" value="Add">
+    </div>
+</form>
+
+<hr>
+
+<div id="output"></div>
+
+<script src="./app.js"></script>
+</body>
+</html>

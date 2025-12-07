@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #out {
+            padding: 10px;
+            width: 500px;
+            height: 100%;
+            background-color: slategray;
+            color: #fff;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Task-2</h1>
+    <!-- 
+        Accept Marks of individual students through prompt
+            John = 87
+            Tom = 56
+            Sam = 96
+        create div block with id result , 
+        print the total marks in h1 tag and 
+        average h3 tag in the block
+      -->
+
+    <button>Click me</button>
+
+    <div id="out"></div>
+
+    <script>
+        var btnEl = document.querySelector("button")
+        var outEl = document.getElementById("out")
+
+        btnEl.addEventListener("click", function () {
+            let x = prompt("Enter student 1 marks?")
+            let y = prompt("Enter student 2 marks?")
+            let z = prompt("Enter student 3 marks?")
+
+            let n1 = Number(x)
+            let n2 = Number(y)
+            let n3 = Number(z)
+
+            let total = n1 + n2 + n3;
+            let avg = total / 3;
+
+            outEl.innerHTML = `<div>
+                <h1> Total Marks = ${total} </h1>
+                <h1> Average marks = ${avg.toFixed(2)} </h1>
+            </div>`;
+        })
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #blk {
+            height: 200px;
+            width: 300px;
+            background-color: slategray;
+            color: #fff;
+            padding: 20px 30px 40px 50px;
+            margin: 5px 10px 15px 20px;
+            text-align: justify;
+            border: 10px solid red;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>clientHeight, clientWidth, clientTop, clientLeft </h1>
+
+    <div id="blk">
+        <h3>Block heading</h3>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sit hic pariatur fuga totam autem deleniti. Quod
+            placeat ipsa similique, blanditiis, odio veniam eos dolore ab recusandae dicta, iure natus ea!</p>
+    </div>
+
+    <script>
+        var x = document.querySelector('#blk');
+
+        console.log('clientheight =', x.clientHeight, "px"); // height+paddingTop+paddingBottom
+        console.log('clientwidth =', x.clientWidth, "px"); // width+paddingLeft+paddingRight
+
+        console.log('client top = ', x.clientTop, "px"); // borderTop
+        console.log('client left = ', x.clientLeft, "px")// borderLeft
+    </script>
+</body>
+
+</html>

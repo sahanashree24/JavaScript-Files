@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>format events</h1>
+    <!-- onselect,oncopy,oncut,onpaste -->
+
+    <div>
+        <label for="">select and copy the text contnet</label><br>
+        <textarea onselect="selHandler()" oncopy="copyHandler()" name="txt1" id="txt1" cols="40" rows="6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut in quae eveniet natus facere magnam sequi. Cumque et hic sequi quidem nihil explicabo quibusdam deserunt dolores omnis, in, delectus voluptas!
+        </textarea>
+    </div>
+    <hr>
+    <div>
+        <label for="">paste and cut text contnet</label><br>
+        <textarea onpaste="pasteHandler()" oncut="cutHandler()" name="txt1" id="txt1" cols="40" rows="6"></textarea>
+    </div>
+
+    <script>
+         function selHandler() {
+             console.log('content selected')
+         }
+
+         function copyHandler() {
+            console.log('content copied')
+         }
+
+         function pasteHandler() {
+            console.log('content pasted')
+         } 
+
+         function cutHandler() {
+            console.log('we cut the content and ready to paste')
+         }
+    </script>
+</body>
+</html>

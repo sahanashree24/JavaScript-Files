@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="container">
+        <div class="row">
+            <div class="title">
+                <h1>username validation</h1>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="box">
+                <form autocomplete="off" method="post" id="loginForm">
+                    <div class="form-item">
+                        <label for="user">Your username</label>
+                        <input type="text" name="user" id="user" class="form-input" placeholder="min 3 and max 10 characters" required>
+                        <strong id="status"></strong>
+                    </div>
+                    <div class="form-item">
+                        <input type="submit" value="Submit" class="btn success">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        let loginForm = document.getElementById("loginForm");
+        let userEl = document.getElementById("user");
+        let status = document.getElementById("status");
+
+        loginForm.addEventListener('submit', function(e){
+            e.preventDefault();
+
+            let reg = /^[A-Za-z]{3,10}$/;
+
+            if(reg.test(userEl.value)) {
+                status.innerText = "valid input";
+                status.style.color = "green";
+                console.log('username =', userEl.value)
+            } else {
+                status.innerText = "invalid input";
+                status.style.color = "red";
+            }
+
+            // status will disappear in 4s
+            setTimeout(function(){
+                status.innerText = "";
+            },4000)
+        })
+    </script>
+</body>
+</html>

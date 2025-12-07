@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            width: 100%;
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+            background-color: teal;
+        }
+    </style>
+</head>
+<body oncontextmenu="handler(event)">
+    <h1>oncontextmenu</h1>
+    
+    <div class="container">
+        <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maiores quam quidem quo amet ex incidunt neque dolorum laboriosam enim ea commodi odit, quia qui perferendis, esse recusandae cupiditate, ut cum.
+        </p>
+    </div>
+
+    <script>
+        // right click menu 
+        function handler(event) {
+            event.preventDefault(); // to avoid page refresh
+            alert("right click is disabled")
+        }
+    </script>
+</body>
+</html>

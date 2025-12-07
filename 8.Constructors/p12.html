@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Custom Constructor</h1>
+
+    <script>
+            /*
+                1. constructor follows function structure
+                2. in the name of constructor first Letter (uppercase)
+                3. constructor can't return
+            */
+        // non parameter
+            function Car() {
+                // property of constructor
+                this.title = "Mahindra thar";
+                this.color = "red";
+                this.fuel = "diesel";
+                this.make = 2025;
+            }
+
+            let x = new Car();
+            console.log('ref = ',x)
+
+            document.write(`<h3> title= ${x.title} </h3>`)
+
+    </script>
+</body>
+</html>

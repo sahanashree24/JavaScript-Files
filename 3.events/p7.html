@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box {
+            padding: 10px;
+            width: 400px;
+            height: 300px;
+            margin: auto;
+            overflow-x: hidden;
+            overflow-y: auto;
+            border: 2px solid slategray;
+        }
+    </style>
+</head>
+<body>
+    <h1>onscroll and onmousewheel</h1>
+
+    <h2 id="out"></h2>
+    <!-- onmousewheel -> check with external mouse with wheel option -->
+    <div id="box" onscroll="handler()">
+        <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Est placeat perspiciatis voluptate fugit laboriosam voluptatem nobis, incidunt officia magni neque ea quas, consequuntur nisi aut eius accusantium unde in iusto.
+            Vero dolores neque, similique illum expedita corrupti reprehenderit, accusantium excepturi enim fugiat eius. Minima voluptates voluptatem obcaecati architecto labore officiis consequatur dolorem facilis maxime, praesentium, at dolores dignissimos voluptatibus in.
+            Voluptatum libero amet nobis perferendis recusandae consequatur maiores ea vero eligendi explicabo corrupti eos, tempore inventore, numquam aliquam quis, repellendus sed deserunt fugit voluptatem debitis provident iste nostrum ducimus! Commodi.
+            Sit animi sapiente iusto facilis obcaecati unde, ipsam adipisci aspernatur, libero eum voluptatem quis pariatur incidunt dignissimos quam. Officia molestias reiciendis repudiandae! Delectus accusantium soluta necessitatibus exercitationem animi corporis quae.
+            Ad mollitia excepturi repellat repudiandae sapiente non assumenda magnam facere distinctio dolor! Est eligendi doloribus perspiciatis reprehenderit. Ad obcaecati nesciunt beatae cupiditate! Dignissimos sequi, illum temporibus commodi at eos sint.
+            Cum, enim tempora odit reiciendis eligendi similique animi consequuntur ab, quod facere commodi temporibus et porro at rerum dolorem nesciunt debitis voluptas? Doloribus quibusdam quia sint aut quo fugiat! Eligendi?
+            Enim recusandae deserunt modi nulla eos, cumque iusto quisquam qui quaerat aliquid, rem ipsum! Hic iure voluptate veniam incidunt omnis ad aspernatur iusto, maxime tempore, earum doloribus itaque ut beatae?
+            Enim, deleniti quisquam dolore voluptas expedita dolor, consectetur ipsa debitis, id deserunt voluptatem ea repellat quibusdam voluptate qui. Fugiat at suscipit corrupti optio soluta eum perferendis, culpa aliquam ducimus ab?
+            Esse dolorum illum sed blanditiis! Delectus maiores libero a nam dolores cupiditate nostrum iusto doloremque architecto! Nesciunt, expedita suscipit optio magnam ex architecto. Iure facere, praesentium dolore maxime delectus consectetur.
+            Odio debitis repellendus delectus ullam earum beatae expedita non impedit aliquam repudiandae corrupti quisquam eligendi est maiores nesciunt ipsum fugiat praesentium, harum doloremque hic reiciendis magni ut sapiente! Ipsam, pariatur.
+            Labore dicta veniam sint dolorum minima? Doloribus nobis dolores nulla ad, repellat nemo voluptatibus iure minima quos esse magni maiores dicta, omnis sint hic. Quibusdam eos accusantium laboriosam eveniet perferendis.
+            Quo esse nesciunt odit dolor maiores consequuntur non facere debitis! Quibusdam fugit quaerat culpa sequi voluptate eos. Rem totam culpa obcaecati commodi corrupti illo odit minus asperiores? Aspernatur, dolorum molestiae?
+            Cum voluptatibus architecto, necessitatibus laudantium ratione ipsum et obcaecati recusandae vero dolores quibusdam deserunt quidem quae commodi. Mollitia, impedit dolor aspernatur quo sapiente velit nemo ut distinctio assumenda. Ut, explicabo?
+            Quo exercitationem ea natus in maxime tenetur! Velit consequatur enim quos hic nihil maxime neque earum beatae est quidem magnam molestiae, delectus id! Modi optio placeat deserunt omnis nisi expedita.
+            Possimus rerum amet dignissimos, magnam facere ut assumenda molestiae nam, minima soluta numquam odio temporibus consequatur officia adipisci quibusdam nobis perferendis aperiam! Reprehenderit commodi blanditiis recusandae, vero pariatur voluptas magni.
+            Veniam nihil cumque, laboriosam odit sit odio ullam quis voluptate optio assumenda eum corporis dolor ipsam doloribus. Repellat distinctio corrupti similique ut corporis! Deleniti explicabo porro laborum consequuntur similique optio.
+            Enim aliquam eligendi quidem quam accusantium eius sapiente vero consequuntur expedita, repudiandae provident eveniet numquam sint molestiae! Asperiores accusantium reiciendis deleniti laboriosam sequi. Consectetur provident distinctio dolor repudiandae, reiciendis vitae.
+            Quibusdam error dolor tempora eveniet. Iusto magnam velit temporibus non! Modi cupiditate omnis tempore earum esse possimus error, atque quisquam debitis mollitia ab aspernatur placeat enim beatae iure minima optio?
+            Voluptas necessitatibus quo voluptatem a nostrum optio, nesciunt autem tempora qui error rerum? Minima eligendi molestiae tempora. Corporis, laudantium. Facilis consequuntur maiores rem incidunt qui, iusto beatae vero sunt hic.
+            Sequi repudiandae quas iste accusamus voluptatibus delectus porro nulla labore laudantium vel optio ullam voluptatum ad officiis praesentium, quod est, enim velit. Eum sed voluptatum ab ex cupiditate nobis rerum?
+            Sunt beatae dolore nesciunt consequatur. Ea officiis, vero aut itaque sequi rerum neque. Minus dolorum ab magni error commodi? Error in impedit illo sed, dolore sapiente qui veniam debitis soluta!
+            Tempore ad tempora id omnis ipsum numquam ex at! Voluptate doloremque obcaecati debitis earum, minus in fugiat mollitia assumenda, nam, totam optio eius quasi est eaque quae aliquid aperiam suscipit.
+            Sed delectus aperiam eaque accusamus suscipit? Earum alias quia pariatur placeat mollitia, tenetur dignissimos animi! Illo, enim, et a facilis consequatur corrupti sit vero, quidem consectetur iure nisi distinctio cum?
+            Dolor voluptatibus dolores, ipsa excepturi quasi sit vitae dolorem, reprehenderit exercitationem nam suscipit quae eveniet dicta quod magnam quia at voluptates, maxime ullam recusandae? Aspernatur eius nisi magni repellendus modi.
+            Debitis, ratione? In provident dignissimos, atque nemo, aperiam minus ducimus nam fuga soluta quisquam harum corrupti dolore necessitatibus, distinctio maiores aliquam ratione hic tenetur odit excepturi. Ut vero culpa provident.
+            Natus incidunt assumenda ad ducimus! Repellendus, quisquam, aspernatur molestias voluptatum harum maiores enim, reiciendis laudantium labore commodi modi exercitationem assumenda dolores natus omnis minus provident. Quasi optio porro est. Laboriosam.
+            Repellat officia officiis culpa ipsa, tenetur tempore sit hic nostrum omnis doloribus sequi voluptates fugiat corporis reiciendis, vel est provident tempora expedita perferendis odit, voluptatem quam non sunt suscipit. Quidem?
+            Ex, itaque. Voluptatum enim iste laborum nulla tempora doloremque quis quia. Eveniet corporis recusandae obcaecati eos et aperiam atque, aliquid qui velit voluptates, cumque aspernatur quibusdam consequatur sint dolore omnis?
+            Iste, perspiciatis! Officiis veniam perspiciatis voluptate dolorum, optio quae autem dignissimos totam quas! Eum, repellat omnis. Dolorem optio voluptatem iusto eos ab alias praesentium hic quod, labore magnam expedita magni.
+            Magnam voluptate accusantium officiis at natus, rem voluptatum doloribus ratione ad mollitia enim culpa fugit vel eligendi est ipsam quam! Reprehenderit libero pariatur minima sit aperiam laboriosam natus corrupti debitis.
+        </p>
+    </div>
+
+    <script>
+        var boxEl = document.getElementById('box')
+        var outEl = document.getElementById('out')
+
+        function handler() {
+            outEl.innerText = boxEl.scrollTop + " px";
+        }
+    </script>
+</body>
+</html>

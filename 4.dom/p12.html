@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>document.getElementsByName()</h1>
+
+    <form action="">
+        <label for="lang">Choose Languages</label>
+        <label>
+            <input type="checkbox" name="lang" id="lang" value="kannada"> Kannada
+        </label>
+        <label>
+            <input type="checkbox" name="lang" id="lang" value="english"> English
+        </label>
+        <label>
+            <input type="checkbox" name="lang" id="lang" value="hindi"> Hindi
+        </label>
+        <label>
+            <input type="checkbox" name="lang" id="lang" value="telugu"> Telugu
+        </label>
+        <label>
+            <input type="checkbox" name="lang" id="lang" value="tamil"> Tamil
+        </label>
+        <label>
+            <input type="checkbox" name="lang" id="lang" value="malayalam"> Malayalam
+        </label>
+    </form>
+
+    <script>
+        var langEls = document.getElementsByName("lang");
+        console.log('lang =', langEls)
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>document.hasFocus()</h1>
+
+    <p id="log">Focus results:</p>
+    <button id="btn">Open new window</button>
+
+    <script>
+        var body = document.querySelector("body")
+        let log = document.querySelector("#log")
+        let btn = document.querySelector("#btn")
+
+        btn.onclick = function () {
+            open("https://flipkart.com", "window title", "height=400px;width=400px;");
+        }
+
+        function checkFocus() {
+            if (document.hasFocus()) {
+                log.innerText = "this document has focus"
+                body.style.backgroundColor = "green";
+            } else {
+                log.innerText = "this document doesn't have focus"
+                body.style.backgroundColor = "#555";
+            }
+        }
+
+        setInterval(checkFocus, 500)
+    </script>
+</body>
+
+</html>

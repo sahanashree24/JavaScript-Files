@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>document.formname.fieldname.value</h1>
+
+    <form method="post" name="userForm">
+        <div>
+            <label for="name">Enter Your name</label>
+            <input type="text" name="name" id="name" required>
+        </div>
+
+        <div>
+            <button class="btn">Submit</button>
+        </div>
+    </form>
+
+    <script>
+        var formEl = document.querySelector("form")
+        formEl.addEventListener("submit", function (event) {
+            event.preventDefault(); // avoid page refresh
+
+            let name = document.userForm.name.value;
+            console.log('user name is = ' + name)
+        })
+    </script>
+</body>
+
+</html>

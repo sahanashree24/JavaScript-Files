@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>document.getElementsByTagName()</h1>
+
+    <p>first paragraph</p>
+    <p>second paragraph</p>
+    <p>third paragraph</p>
+    <p>fourth paragraph</p>
+    <p>fifth paragraph</p>
+    <p>sixth paragraph</p>
+    <p>seventh paragraph</p>
+    <p>eighth paragraph</p>
+
+    <script>
+        var paraEl = document.getElementsByTagName("p");
+        console.log('paraElements =', paraEl)
+
+        console.log('length =', paraEl.length)
+
+        for (let i = 0; i < paraEl.length; i++) {
+            paraEl[i].style.color = "red";
+            paraEl[i].style.textAlign = "center";
+        }
+    </script>
+</body>
+
+</html>

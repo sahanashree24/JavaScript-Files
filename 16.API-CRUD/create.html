@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="block">
+            <a href="index.html" class="logo">JavaScript CRUD</a>
+
+            <div class="menu">
+                <a href="index.html">Home</a>
+                <a href="create.html">Create</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container">
+        <div class="row">
+            <div class="title">
+                <h1>Create User</h1>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="card">
+                <form autocomplete="off" method="post" id="userForm">
+                    <div class="form-item">
+                        <label for="name">Your name</label>
+                        <input type="text" name="name" id="name" class="form-input" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="email">Your email</label>
+                        <input type="email" name="email" id="email" class="form-input" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="mobile">Your Mobile</label>
+                        <input type="number" name="mobile" id="mobile" class="form-input" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="age">Your age</label>
+                        <input type="number" name="age" id="age" class="form-input" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="role">Your Role</label>
+                        <input type="text" name="role" id="role" class="form-input">
+                    </div>
+                    <div class="form-item">
+                        <label for="address">Your Address</label>
+                        <textarea name="address" id="address" class="form-input" cols="40" rows="6"></textarea>
+                    </div>
+                    <div class="form-item">
+                        <div class="btn-group">
+                            <input type="submit" value="Add User" class="btn success">
+                            <input type="reset" value="Clear" class="btn danger">
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="./js/create.js"></script>
+</body>
+</html>

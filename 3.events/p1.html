@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Events</h1>
+    <!-- 
+        Action listeners
+            with events we can recognize the actions executing on DOM
+        
+    implement the action listeners on dom - 3 ways
+        1. event as an attribute
+        2. using DOM.addEventListener(event,callback_function)
+        3. DOM.event = callback_function
+    -->
+
+    <p onclick="handler()">Click Me</p>
+    <script>
+        // event as an attribute
+        function handler() {
+            alert("welcome to events")
+        }
+    </script>
+</body>
+</html>

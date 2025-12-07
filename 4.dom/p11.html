@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .active {
+            color: green;
+            text-align: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>document.getElementsByClassName()</h1>
+
+    <p class="txt">sample text</p>
+    <p class="txt">sample text</p>
+    <p class="txt">sample text</p>
+    <p class="txt">sample text</p>
+    <p class="txt">sample text</p>
+    <p class="txt">sample text</p>
+    <p class="txt">sample text</p>
+
+    <button>Toggle</button>
+
+    <script>
+        var pEl = document.getElementsByClassName("txt");
+        console.log('pEl = ', pEl)
+
+        var btEl = document.querySelector("button")
+        btEl.onclick = function () {
+            for (let i = 0; i < pEl.length; i++) {
+                pEl[i].classList.toggle("active")
+            }
+        }
+    </script>
+</body>
+
+</html>

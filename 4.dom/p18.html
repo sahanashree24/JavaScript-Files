@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>document.createTextNode()</h1>
+
+    <button onclick="handler('yes..!')">Yes..</button>
+    <button onclick="handler('no..!')">No..</button>
+    <button onclick="handler('we can..!')">We can..</button>
+
+    <h1 id="p1"> Sample heading.. </h1>
+
+    <script>
+        function handler(msg) {
+            let newTxt = document.createTextNode(msg);
+            let p1 = document.getElementById("p1");
+            p1.appendChild(newTxt);
+        }
+    </script>
+</body>
+
+</html>

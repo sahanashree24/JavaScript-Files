@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .btn {
+            padding: 10px 12px;
+            border: none;
+            font-size: 1.1rem;
+            cursor: pointer;
+        }
+
+        .success {
+            background-color: green;
+            color: #fff;
+        }
+
+        .remove {
+            background-color: orangered;
+            color: #fff;
+        }
+
+        .toggle {
+            background-color: slategray;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>classList</h1>
+    <!-- add(class), remove(class), toggle(class) -->
+
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus mollitia iure deleniti eligendi
+            laboriosam quaerat minima minus quos tempore quo reprehenderit culpa, cum doloribus possimus aspernatur
+            molestias eveniet consequatur commodi.</p>
+    </div>
+
+    <button class="btn success">Add Class</button>
+
+    <button class="btn remove">Remove Class</button>
+
+    <button class="btn toggle">Toggle Class</button>
+
+    <script>
+        var successEl = document.querySelector(".success");
+        var removeEl = document.querySelector(".remove");
+        var toggleEl = document.querySelector(".toggle");
+
+        var divEl = document.querySelector("div")
+
+        successEl.onclick = function () {
+            divEl.classList.add("success")
+        };
+        removeEl.onclick = function () {
+            divEl.classList.remove("success")
+        };
+        toggleEl.onclick = function () {
+            divEl.classList.toggle("success")
+        };
+    </script>
+</body>
+
+</html>

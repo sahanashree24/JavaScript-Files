@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Operators</h1>
+    <!-- 
+        1. Arithmetic  
+            + - * / % 
+        2. Logical
+            && ||  !
+        3. Relational/conditional
+            > < >= <= ==(equal to - check value) === (strictly equal - value + datatype) !==
+        4. inc/dec
+            pre  ++i   --i  i = i+1
+            post i++   i--  i = i-1 
+        5. assignment
+            =, +=, -= , *=, /=, %=
+        6. ternary - condition ? true : false
+    -->
+
+    <script>
+        var x = 44;
+        var y = 20;
+
+        document.write(`<h2> sum = ${x + y} </h2>`)
+        document.write(`<h2> mod = ${ x % y } </h2>`)
+        document.write(`<h2> diff = ${x - y } </h2>`)
+        document.write(`<h2> mul = ${ x * y } </h2>`)
+        document.write(`<h2> div = ${x / y } </h2>`)
+
+        document.write(`<hr/>`)
+
+        document.write(`<h1>  x > y = ${ x > y } </h1>`)
+        document.write(`<h1>  x < y = ${ x < y } </h1>`)
+        document.write(`<h1>  (x == y) = ${ x == y } </h1>`)
+
+        var a = 20
+        var b = "20"
+        var c = 20
+
+        document.write(`<h1>  (a == b)  ${ a == b } </h1>`)
+        document.write(`<h1>  (a === b)  ${ a === b } </h1>`)
+
+        document.write(`<h1> a = ${a = a+ 1} </h1>`)
+        document.write(`<h1> a = ${b = b - 1} </h1>`)
+    </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box {
+            width: 500px;
+            height: 100%;
+            padding: 20px;
+            background-color: slateblue;
+            color: #fff;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>w.a.p to print math table - accept the input number from user using prompt </h1>
+
+    <button>Generate Table</button>
+
+    <div id="box"></div>
+
+    <script>
+        var btnEl = document.querySelector("button")
+        var boxEl = document.getElementById("box")
+
+        btnEl.onclick = function () {
+            let x = prompt("Enter the number?");
+            let num = Number(x)
+
+            for (let i = 1; i <= 10; i++) {
+                boxEl.innerHTML += `<p> ${num} * ${i} = ${num * i} </p>`;
+                //  document.write(`<p> ${num} * ${i} = ${num * i} </p>`);
+            }
+        }
+    </script>
+</body>
+
+</html>

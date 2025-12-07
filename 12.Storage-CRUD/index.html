@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="title">
+            <h1>Local Storage</h1>
+        </div>
+
+        <div class="row">
+            <div class="box">
+                <form method="post" autocomplete="off" id="regForm">
+                    <div class="form-item">
+                        <label for="name">Your name</label>
+                        <input type="text" name="name" id="name" class="form-input" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="email">Your email</label>
+                        <input type="email" name="email" id="email" class="form-input" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="pass">Your password</label>
+                        <input type="password" name="pass" id="pass" class="form-input" required>
+                    </div>
+                    <div class="form-item">
+                        <div class="btn-group">
+                            <input type="submit" value="Register" class="btn success">
+                            <input type="reset" value="Clear" class="btn clear">
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="row">
+            <main id="output">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>id</th>
+                            <th>name</th>
+                            <th>email</th>
+                            <th>password</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="userInfo"></tbody>
+                </table>
+            </main>
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>

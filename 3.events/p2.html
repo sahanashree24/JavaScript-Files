@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Event</h1>
+    <button id="btn">Click me</button>
+
+    <script>
+        var btnEl = document.getElementById('btn');
+        
+        // 2. using DOM.addEventListener(event,callback_function)
+        btnEl.addEventListener("click", function(){
+            alert("event listener called")
+        });
+    </script>
+</body>
+</html>

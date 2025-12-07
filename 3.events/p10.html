@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>onchange event on checkbox and radio buttons</h1>
+
+    <div>
+        <label for="gender">Choose Gender</label>
+       <div onchange="handler1(event)">
+            <label>
+                <input type="radio" name="gender" id="" value="male" checked> male
+            </label>
+            <label>
+                <input type="radio" name="gender" id="" value="female"> female
+            </label>
+            <label>
+                <input type="radio" name="gender" id="" value="transgender"> transgender
+            </label>
+       </div>
+    </div>
+
+
+    <hr>
+
+    <div>
+        <label for="lang">Choose Languages</label>
+        <div onchange="handler2(event)">
+            <label>
+                <input type="checkbox" name="lang" id="" value="kannada"> Kannada
+            </label>
+            <label>
+                <input type="checkbox" name="lang" id="" value="english"> English
+            </label>
+            <label>
+                <input type="checkbox" name="lang" id="" value="tamil"> Tamil
+            </label>
+            <label>
+                <input type="checkbox" name="lang" id="" value="telugu"> Telugu
+            </label>
+            <label>
+                <input type="checkbox" name="lang" id="" value="malayalam"> Malayalam
+            </label>
+            <label>
+                <input type="checkbox" name="lang" id="" value="hindi"> Hindi
+            </label>
+            <label>
+                <input type="checkbox" name="lang" id="" value="marati"> Marati
+            </label>
+        </div>
+    </div>
+
+    <script>
+        function handler1(event) {
+            console.log('target =', event.target)
+            console.log('target value =', event.target.value)
+        }
+
+
+        function handler2(event) {
+            var checkEl = event.target;
+            console.log('checkEl =', checkEl)
+
+            if(checkEl.type === "checkbox") {
+                var allChEl = document.querySelectorAll('input[type="checkbox"]:checked')
+                console.log('checked items =', allChEl)
+                
+                var data =  Array.from(allChEl).map(item => {
+                    return item.value
+                })
+                console.log('languages = ', data)
+            }
+        }
+    </script>
+</body>
+</html>

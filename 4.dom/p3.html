@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>document.getElementById(id).value and .event</h1>
+
+    <div>
+        <label for="user">Your name</label>
+        <input type="text" name="user" id="user">
+    </div>
+
+    <div>
+        <h3 id="out"></h3>
+    </div>
+
+    <script>
+        var userEl = document.getElementById("user")
+        var outEl = document.getElementById("out")
+
+        userEl.onkeyup = function(event) {
+           // outEl.innerText = userEl.value;
+            outEl.innerText = event.target.value;
+        };
+    </script>
+</body>
+</html>

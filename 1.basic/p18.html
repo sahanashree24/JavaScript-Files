@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Object Array</h1>
+    <script>
+         // object array
+         var users  = [
+            {
+                id: 1,
+                name: "john"
+            },
+            {
+                id: 2,
+                name: "sam"
+            },
+            {
+                id: 3,
+                name: "mark"
+            }
+         ]
+
+         console.log('users =', users)
+
+         // array constructor parameter
+         var users1  = new Array({
+            id: 1,
+            name: "john"
+        },
+        {
+            id: 2,
+            name: "sam"
+        },
+        {
+            id: 3,
+            name: "mark"
+        })
+        console.log('users1 =', users1)
+
+
+    // array constructor 
+    let users2 = new Array()
+    users2[0] = {
+        id: 22,
+        name: "mark"
+    };
+
+    users2[1] = {
+        id: 23,
+        name: "john"
+    }
+
+    console.log('users2 =', users2)
+
+    // from object to json array
+    console.log('json =', JSON.stringify(users))
+
+    // from json to object
+    var json1 = JSON.stringify(users)
+    console.log('object =', JSON.parse(json1))
+    </script>
+</body>
+</html>

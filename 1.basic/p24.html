@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>callback functions</h1>
+    <!-- 
+    array iterators
+        forEach(function(val,index){})
+        for(var item of array){}
+        for(var item in array){}
+    -->
+
+    <script>
+        var colors = ["white", "black", "red", "blue", "green"];
+
+         // array.forEach(function(val,index){ }) - iterator (destructure the array elements)
+
+         colors.forEach(function(color,index){
+            document.write(`<h3> ${index} ${color} </h3>`)
+         });
+
+         var users = ["john", "tom", "mac"]
+         users.forEach((user,index) => {
+            document.write(`<h3> ${index} ${user} </h3>`)
+         });
+
+         // numbers array
+         
+    </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            overflow-x: hidden;
+        }
+
+        #blk {
+            width: 100%;
+            height: 100%;
+            padding: 20px;
+            background-color: slategray;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>setAttribute(name,value) and removeAttribute(name)</h1>
+
+    <button id="set">Set Attribute</button>
+    <button id="remove">Remove Attribute</button>
+
+    <div id="blk"></div>
+
+    <script>
+        let blkEl = document.getElementById("blk");
+        let imageEl = document.createElement("img");
+
+        let setBtn = document.getElementById("set")
+        let remBtn = document.getElementById("remove")
+
+        setBtn.onclick = function () {
+            imageEl.setAttribute("src", "https://picsum.photos/1200/800")
+            imageEl.setAttribute("alt", "no image found")
+            imageEl.setAttribute("width", "200")
+            imageEl.setAttribute("height", "200")
+            blkEl.appendChild(imageEl)
+        }
+        remBtn.onclick = function () {
+            imageEl.removeAttribute("width")
+            imageEl.removeAttribute("height")
+        }
+    </script>
+</body>
+
+</html>

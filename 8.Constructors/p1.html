@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Date Constructors</h1>
+
+    <script>
+        let today = new Date();
+        console.log("date =", today);
+
+        document.write(`<h4> ${today} </h4>`);
+        document.write(`<h4> day = ${today.getDay()} </h4>`);
+        document.write(`<h4> date = ${today.getDate()}  </h4>`);
+        document.write(`<h4> month = ${today.getMonth()} </h4>`);
+        document.write(`<h4> year = ${today.getFullYear()} </h4>`);
+
+        document.write(`<h4> hour = ${today.getHours()} </h4>`);
+        document.write(`<h4> min = ${today.getMinutes()}  </h4>`);
+        document.write(`<h4> sec = ${today.getSeconds()} </h4>`);
+        document.write(`<h4> ms = ${today.getMilliseconds()} </h4>`);
+
+        document.write(`<h3> string = ${today.toString()} </h3>`)
+        document.write(`<h3> date string = ${today.toDateString()} </h3>`)
+        document.write(`<h3> local date string = ${today.toLocaleDateString()} </h3>`)
+
+        document.write(`<h3> time string (24hrs) = ${today.toTimeString()} </h3>`)
+        document.write(`<h3> local time string (12hrs) = ${today.toLocaleTimeString()} </h3>`)
+    </script>
+</body>
+
+</html>

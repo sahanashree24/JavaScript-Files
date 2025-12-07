@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #blk {
+            width: 300px;
+            height: 300px;
+            overflow: auto;
+            background-color: #ddd;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>scrollTop(y-axis) and scrollLeft (x-axis) </h1>
+
+    <h2 id="out"></h2>
+
+    <div id="blk">
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Totam quis quaerat et soluta ipsum amet
+            consectetur, cumque, nam placeat eum assumenda voluptatum molestiae nobis officiis beatae! Suscipit
+            excepturi facilis consectetur!
+            Perspiciatis corrupti saepe magni ipsam dicta voluptas necessitatibus cupiditate ea accusamus nisi, minus,
+            nostrum odit consequuntur doloribus aliquam at libero, fugit veniam ut impedit. Assumenda incidunt
+            dignissimos dolor quia odio.
+            Inteneturtemporibusnostrumdolorundehicexpeditavoluptatesporroiustoeasequiinventoresuscipitobcaecatidoloresoditprovidenttemporaabculpanemo!Facilisaspernaturtemporeofficiacommodiveritatissapiente.
+
+            Id sunt ad eligendi voluptatibus quis perspiciatis voluptate maxime quo repellat illum pariatur
+            reprehenderit non doloremque officia quod possimus suscipit, error quaerat! Odit natus fuga fugit maiores
+            architecto! Minus, provident?
+            Vero, praesentium ea. Dicta deleniti ipsam dignissimos nesciunt temporibus numquam modi commodi pariatur quo
+            recusandae est explicabo doloremque atque architecto, eos autem ratione aliquid quidem, esse consequuntur
+            corrupti velit veniam!
+            Voluptatibus error hic, repellat accusantium consequatur fuga optio cumque praesentium, dolorem sint,
+            exercitationem laudantium iure minus minima quibusdam perspiciatis ad veniam. Neque facilis laborum id nihil
+            quod cum praesentium molestias.
+            Nisi odio nulla quae iure placeat impedit natus corporis dolores illo odit, error quisquam nobis laborum
+            voluptatibus sit ducimus maiores! Tenetur cum nobis eum quo quasi laudantium unde deserunt nam?
+            Quidem ratione veniam et, laborum numquam hic aliquid veritatis, nemo labore ad iusto impedit odio inventore
+            porro ipsa excepturi nulla deserunt dolores fuga similique rerum fugiat a debitis perferendis? Qui.
+            Sint, corporis natus, quis officiis molestiae itaque velit facere nam voluptatem nihil sit nemo, soluta
+            exercitationem expedita enim aliquid obcaecati blanditiis placeat culpa alias debitis! Placeat eum sint
+            consequuntur molestiae.
+            Iusto repudiandae a facere totam, id optio sed fuga dolorem perferendis! Obcaecati tempore nobis recusandae
+            expedita magni asperiores. Laudantium voluptatem dignissimos ea numquam repellendus necessitatibus ex quo.
+            Numquam, corrupti iusto.
+            Ratione, libero quod, officiis necessitatibus ullam iusto eius ipsa praesentium unde reiciendis nihil.
+            Libero fuga laborum earum dignissimos dolores eum dicta beatae ipsa? Ratione nemo vitae consequatur
+            repudiandae consequuntur deserunt.
+            Perspiciatis porro vel ad saepe aperiam voluptates aliquam repudiandae, at voluptatibus! Ut veniam obcaecati
+            numquam sequi non doloremque tenetur ducimus iure fugiat, provident, incidunt dolore itaque soluta deserunt
+            corporis nam?
+            Sapiente, voluptate? Tempore deserunt aliquam ut! Nemo voluptate soluta vitae incidunt quisquam quas
+            pariatur dignissimos voluptates iste ipsa officia, mollitia dicta cumque assumenda totam quasi? Cumque
+            perferendis at maiores quam.
+            Alias quos suscipit nam recusandae voluptatibus, magni fuga vitae sequi autem odio temporibus porro nisi
+            aperiam explicabo dolore, laboriosam dignissimos a repudiandae? Consectetur eveniet, aliquam optio eum totam
+            qui ab!
+            Cum officia reiciendis tempore cumque laudantium labore, nulla nobis amet temporibus doloremque placeat ut
+            natus quos officiis mollitia in animi non aperiam repellendus? Aspernatur voluptas delectus incidunt laborum
+            amet placeat.
+            Illo quam delectus distinctio rem id veritatis itaque culpa odit. Nesciunt eos deleniti eaque repellat
+            adipisci explicabo rerum suscipit, dolore, corrupti perferendis consequatur voluptates! Error eveniet
+            tempore velit sapiente esse.
+            Ad quis ipsam quos pariatur! Commodi ea corporis nam eos veniam aperiam suscipit, impedit asperiores optio?
+            Adipisci impedit consequuntur molestias labore facere. Sint quos a praesentium eveniet quas qui recusandae?
+            Beatae, ducimus quae, consectetur est tenetur quos ex deleniti iste numquam placeat autem libero ea incidunt
+            velit quis architecto illo veniam expedita, corrupti hic? Laudantium architecto animi in totam dolorum?
+            Tempore hic quidem totam quisquam distinctio corrupti fugiat tenetur blanditiis eos autem, a perferendis
+            praesentium asperiores? Quia nesciunt enim non incidunt explicabo reiciendis debitis aspernatur sunt.
+            Mollitia quis aliquam deleniti.
+            Sit recusandae praesentium maxime optio illo dolorum possimus, nesciunt assumenda omnis sequi explicabo quo
+            laborum minus nemo beatae nihil harum molestias nostrum eos atque suscipit corporis? Nobis eum veritatis ab!
+        </p>
+    </div>
+
+    <script>
+        let blkEl = document.getElementById("blk")
+        let outEl = document.getElementById("out")
+
+        blkEl.addEventListener('scroll', function () {
+            outEl.innerText = `Left(x)= ${Math.round(blkEl.scrollLeft)}px & Top(y)=${Math.round(blkEl.scrollTop)}px`;
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>document.querySelectorAll(tag/id/class)</h1>
+
+    <p>test para</p>
+    <p>test para</p>
+    <p>test para</p>
+    <p>test para</p>
+
+    <hr>
+
+    <h4 id="msg">test message</h4>
+    <h4 id="msg">test message</h4>
+    <h4 id="msg">test message</h4>
+    <h4 id="msg">test message</h4>
+    <h4 id="msg">test message</h4>
+
+    <hr>
+
+    <h5 class="txt">Sample heading</h5>
+    <h5 class="txt">Sample heading</h5>
+    <h5 class="txt">Sample heading</h5>
+    <h5 class="txt">Sample heading</h5>
+    <h5 class="txt">Sample heading</h5>
+
+    <script>
+        var pEl = document.querySelectorAll('p');
+        console.log('pEl =', pEl)
+
+        var msgEl = document.querySelectorAll('#msg')
+        console.log('msg =', msgEl)
+
+        var txtEl = document.querySelectorAll(".txt")
+        console.log('txt =', txtEl)
+    </script>
+</body>
+
+</html>

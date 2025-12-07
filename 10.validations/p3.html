@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="container">
+        <div class="row">
+            <div class="title">
+                <h1>indian mobile number validation</h1>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="box">
+                <form autocomplete="off" method="post" id="loginForm">
+                    <div class="form-item">
+                        <label for="mobile">Your indian mobile</label>
+                        <input type="text" name="mobile" id="mobile" class="form-input" placeholder="indian mobile number" required>
+                        <strong id="status"></strong>
+                    </div>
+                    <div class="form-item">
+                        <input type="submit" value="Submit" class="btn success">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        let loginForm = document.getElementById("loginForm");
+        let mobileEl = document.getElementById("mobile");
+        let status = document.getElementById("status");
+
+        loginForm.addEventListener('submit', function(e){
+            e.preventDefault();
+
+            let reg = /^(0|\+91)[6-9]\d{9}$/;
+
+            if(reg.test(mobileEl.value)) {
+                status.innerText = "valid mobile number";
+                status.style.color = "green";
+                console.log('mobile number =', mobileEl.value)
+            } else {
+                status.innerText = "invalid mobile number";
+                status.style.color = "red";
+            }
+
+            // status will disappear in 4s
+            setTimeout(function(){
+                status.innerText = "";
+            },4000)
+        })
+    </script>
+</body>
+</html>

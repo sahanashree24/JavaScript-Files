@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Object</h1>
+
+    <script>
+         /*
+            var object = {
+                key: value -> property
+            }
+         */
+
+         var user = {
+            name: "john",
+            email: "john@gmail.com",
+            mobile: "9966885544",
+            address: {
+                city: "bengaluru",
+                pin: 560079,
+                cord: {
+                    lng: "12deg 3.3' ",
+                    lat: "33.4deg 5' ",
+                }
+            }
+         };
+         console.log('user = ', user)
+         
+         document.write(`<h2> user = ${user} </h2>`); // dom cann't destructure the object
+         document.write(`<h2> user name = ${user.name} </h2>`); // obect.key
+         document.write(`<h2> user email = ${user.email} </h2>`); // obect.key
+         document.write(`<h2> user mobile = ${user["mobile"]} </h2>`); // obect["key"]
+         document.write(`<h2> user city = ${user["address"]["city"]} </h2>`); // obect["key"]
+         document.write(`<h2> user pin = ${user.address.pin} </h2>`); // object.parent.child
+
+
+         var course = {
+            title: "javascript",
+            type: "frontend",
+            lang: "script",
+            topics: {
+                first: "basics",
+                second: "core",
+                third: "OOJS",
+                fourth: "ecmascript"
+            }
+         }
+    </script>
+</body>
+</html>

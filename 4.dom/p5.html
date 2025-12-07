@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>document.querySelector(tag/#id/.class)</h1>
+
+    <h1 id="out"></h1>
+    <h2 class="txt"></h2>
+    <button>Click Me</button>
+
+    <script>
+        var btnEl = document.querySelector("button")
+        var outEl = document.querySelector("#out")
+        var txtEl = document.querySelector(".txt")
+    // domEl.event = handler()
+      /*  btnEl.onclick = function(event) {
+            outEl.textContent = "welcome to javascript";
+            txtEl.innerText = "this is our second message";
+            event.target.textContent = "button clicked";
+        }; */
+
+
+    // domEl.addEventListener(event,handler)
+    btnEl.addEventListener('click', function(event){
+        outEl.textContent = "welcome to javascript";
+        txtEl.innerText = "this is our second message";
+        event.target.textContent = "button clicked";
+    });
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>exec()</h1>
+
+    <p>It returns an array of captures, or null if there is no match</p>
+
+    <script>
+        var str = "welcome to javascript, today we are learning JavaScript regular expression. JAVASCRIPT is a frontend script. Every browser has built in Javascript compiler.";
+
+        let reg = /javascript/gi;
+
+        let out = reg.exec(str);
+
+        if(out) {
+            console.log(`matched = `, out)
+        } else {
+            console.log('not matched = ', out)
+        }
+    </script>
+</body>
+</html>

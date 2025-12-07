@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <style>
+        #clock {
+            padding: 20px;
+            background-color: orange;
+            color:#fff;
+        }
+    </style> -->
+</head>
+<body>
+    <h1>document.getElementById(id)</h1>
+
+    <div id="clock"></div>
+    <button onclick="handler()">click me</button>
+
+    <script>
+        var clkEl = document.getElementById("clock")
+
+        /* document.getElementById(id).innerHTML - html tag + text
+                                      .innerText - text (string)
+                                      .style - css properties
+                                      .value - value from inputs
+                                      .event - all js events
+                                      .eventlistener - addEventListener(event,callback)
+                                       */
+        function handler() {
+            clkEl.innerHTML = `<h2> ${new Date().toLocaleTimeString()} </h2>`;
+            clkEl.style.backgroundColor = "green";
+            clkEl.style.color = "white";
+            clkEl.style.padding = "10px";
+        }
+    </script>
+</body>
+</html>

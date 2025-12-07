@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>replacing the position of two words</h1>
+    <script>
+        var str = "Hello world";
+        let ex1 = /(\w+)\s(\w+)/;
+        let out = str.replace(ex1,"$2 $1");
+        console.log('input =', str)
+        console.log('output =', out)
+
+        // javascript is a frontend script
+          var str2 = "is frontend javascript a script"
+          var ex2 = /(\w+)\s(\w+)\s(\w+)\s(\w+)\s(\w+)/;
+          let out2 = str2.replace(ex2,"$3 $1 $4 $2 $5");
+
+          console.log('input =', str2)
+          console.log('output =', out2)
+    </script>
+</body>
+</html>
